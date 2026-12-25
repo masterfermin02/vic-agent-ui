@@ -259,3 +259,7 @@ php artisan wayfinder:generate
 | `GET` | `/agent/workspace` | `agent.workspace` | Main agent view |
 | `POST` | `/agent/call/dial` | `agent.call.dial` | Manual dial |
 | `POST` | `/agent/call/disposition` | `agent.call.disposition` | Submit disposition |
+
+## Support this project
+
+If this project helps you, you can **[sponsor it on GitHub](https://github.com/sponsors/masterfermin02)**. Need help with VICIdial or Asterisk? See my **[integration and support services](https://fperdomo.dev/vicidial)**.
