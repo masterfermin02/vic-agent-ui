@@ -2,6 +2,8 @@
 
 A modern, real-time web interface for VICIdial call center agents built with Laravel 12, Inertia.js v2, and Vue 3.
 
+> Want this running on your VICIdial server? [See the demo, services and prices](https://fperdomo.dev/vicidial).
+
 ## Screenshot
 
 ![Agent Workspace](screen/agent_screen.png)
